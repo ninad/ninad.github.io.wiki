@@ -1,3 +1,3 @@
-Use pages on the left to see working drafts 
+Use pages on the right to see working drafts 
 
 
