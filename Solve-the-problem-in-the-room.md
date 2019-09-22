@@ -1,5 +1,6 @@
-…and then focus on growth
-dont ONLY spend time bringin people to the party, (Marketing + LSH of your onboarding funnel)
+And after that, focus on growth
+
+Dont ONLY spend time bringin people to the party, (Marketing + LSH of your onboarding funnel)
 see first what people who are coming what they are doing (focus on RIGHTof the onboarding funnel)
 give them something to do — two people left alone will do nothing, (optimise RHS of the Onboarding funnel)
 solve the problem in the room
