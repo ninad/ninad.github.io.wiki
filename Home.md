@@ -1,2 +1,3 @@
-# Thoughts 
-## A Pattern language for communicating at work (draft)
+Use pages on the left to see working drafts 
+
+
