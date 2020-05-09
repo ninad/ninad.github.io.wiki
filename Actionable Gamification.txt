@@ -1,0 +1,70 @@
+# Actionable Gamification
+
+Post: https://yukaichou.com/gamification-examples/octalysis-complete-gamification-framework/
+Video: 
+Book: 
+
+## Human focused design HFD (vs function focused design)
+- most system are focus on function, and assume users will behave as expected 
+- optimists for usability functionality 
+- Human focused design accounts for feelings, emotions, fears
+- System focused design is like a factory where people are expected to do takes 
+- human focused design is like a theme park where people are enjoying themselves 
+- Games master HFD
+- Just because the product is useful, creates value, improves efficiency does not mean people will use it. (Instead they will play games which are less useful but fun)
+> Making it easy is not enough, if people don't have motivation  no matter how easy it is - it wont matter. 
+
+
+## Game design 
+- Bad game design: People focus on game elements vs *Core drivers* like badges, leaderboards etc but still are not successful. Most games have all these elements but still only a few are 
+- Good game design: focus on how do I want my user **feel**
+- What are the elements will make the user feel
+
+## Octalysis framework - 8 core driver
+### Epic Meaning and Calling
+
+**Wikipedia** 
+
+- people who contribute also donate
+- People think this work is more important then themselves 
+- Save humanity knowledge 
+
+**Child Hospital Pain Squad** 
+
+- https://www.youtube.com/watch?v=u4acIpWrnzo&t=931s
+- Child record how they feel after medication 
+- How to motivate children to fill in this 
+- Pain squad app on iPhone 
+- Each child given a mission to check in at a certain time to help combat against pain
+- Video of actors in uniform to motivate them and as they add data they are given badges and promotions 
+- this gives the children a sense that there is something thing bigger then themselves that they are contributing to
+- Hiring actors with costumes and recording videos was key
+
+**Waze**
+
+- A navigation app could have been made just functional
+- They gave it meaning by designing an onboarding theme "Help beat traffic monster together"
+- People contribute to beat traffic which is higher vision. 
+- The vision was so motivation that even when the app failed at Navigation from point a to b, people went out of the way to fix it. 
+
+
+**Apple**
+
+- Only two ads apple ran
+- 1984 - apple liberates people
+- Think Different - crazy ones 
+- None of their ads show product and features they only sell the vision 
+- Which makes people irrotational 
+
+### Development and Accomplishment 
+**EBay**
+- Seller badges 
+- Printed letters 
+- On the buy side they have bidder wards, people pay more sometimes but get a sense of winning as they outbid someone else
+
+**Twitter**
+- One side networks 
+
+
+### Empowerment of Creativity and Feedback
+- 
